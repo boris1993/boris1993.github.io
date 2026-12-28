@@ -2,7 +2,7 @@
 title: "友情链接"
 source: https://www.boris1993.com/friends/
 date: 2026-11-08
-updated: 2026-11-23
+updated: 2026-12-28
 ---
 
 # 友情链接
@@ -19,6 +19,12 @@ updated: 2026-11-23
 | 图标 | [https://www.boris1993.com/favicon.ico](https://www.boris1993.com/favicon.ico) |
 
 ## 大佬们
+
+Huaiyao Jin
+
+Huaiyao's Records
+
+[](https://www.jinhuaiyao.com)
 
 微复习
 
