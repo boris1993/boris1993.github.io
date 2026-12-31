@@ -2,7 +2,7 @@
 title: "友情链接"
 source: https://www.boris1993.com/friends/
 date: 2026-11-08
-updated: 2026-12-28
+updated: 2026-12-31
 ---
 
 # 友情链接
@@ -61,6 +61,12 @@ Harrison的童年
 その人の声を 聞くだけで 失神しそうな
 
 [](https://mjt.asia)
+
+楠神的blog
+
+分享羊毛电商个人感悟，网络上的一隅
+
+[](https://blog.83955506.xyz)
 
 ## 博客联盟
 

@@ -2,7 +2,7 @@
 title: "深入了解Redis的Pub/Sub"
 source: https://www.boris1993.com/translation-redis-pubsub-in-depth.html
 date: 2025-03-15
-updated: 2026-12-28
+updated: 2026-12-31
 tags: [Redis, Pub/Sub]
 categories: [翻译]
 ---
