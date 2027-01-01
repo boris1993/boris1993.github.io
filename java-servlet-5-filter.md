@@ -2,7 +2,7 @@
 title: "循序渐进写一个Servlet(5) - Filter"
 source: https://www.boris1993.com/java-servlet-5-filter.html
 date: 2019-03-13
-updated: 2026-12-31
+updated: 2027-01-01
 tags: [Java, Servlet, Filter]
 categories: [学知识]
 ---

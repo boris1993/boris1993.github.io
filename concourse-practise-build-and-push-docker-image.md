@@ -2,7 +2,7 @@
 title: "Concourse实战 - 监控GitHub release并自动构建镜像"
 source: https://www.boris1993.com/concourse-practise-build-and-push-docker-image.html
 date: 2023-01-29
-updated: 2026-12-31
+updated: 2027-01-01
 tags: [concourse, concourse-ci, vault]
 categories: [学知识]
 ---

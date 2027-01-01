@@ -2,7 +2,7 @@
 title: "Spring bean的作用域"
 source: https://www.boris1993.com/java-spring-bean-scopes.html
 date: 2020-02-22
-updated: 2026-12-31
+updated: 2027-01-01
 tags: [Java, Spring Boot]
 categories: [学知识]
 ---

@@ -2,7 +2,7 @@
 title: "Java源码阅读 - HashMap"
 source: https://www.boris1993.com/java-read-src-hashmap.html
 date: 2020-01-06
-updated: 2026-12-31
+updated: 2027-01-01
 tags: [Java, HashMap]
 categories: [学知识]
 ---

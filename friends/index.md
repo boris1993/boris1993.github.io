@@ -2,7 +2,7 @@
 title: "友情链接"
 source: https://www.boris1993.com/friends/
 date: 2026-11-08
-updated: 2026-12-31
+updated: 2027-01-01
 ---
 
 # 友情链接
@@ -18,6 +18,8 @@ updated: 2026-12-31
 | 描述 | Boris has arrived! |
 | 图标 | [https://www.boris1993.com/favicon.ico](https://www.boris1993.com/favicon.ico) |
 
+如要提交友链申请，可以通过页面底部的表单提交你的网站信息。
+
 ## 大佬们
 
 Huaiyao Jin
@@ -25,6 +27,12 @@ Huaiyao Jin
 Huaiyao's Records
 
 [](https://www.jinhuaiyao.com)
+
+吐槽大王部落格
+
+正在学习接受不完美的世界！
+
+[](https://tcdw.net/)
 
 微复习
 
@@ -135,3 +143,19 @@ boke.lu · 博客收录展示平台~
 开往-友链接力
 
 [](https://www.travellings.cn/go.html)
+
+## 友链申请
+
+网站名称 
+
+网站简介 
+
+网站地址 
+
+Favicon 地址 
+
+正在加载验证组件。
+
+提交申请
+
+提交友链申请需要 JavaScript 支持。请在浏览器中启用 JavaScript，然后刷新页面。

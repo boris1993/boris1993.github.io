@@ -2,7 +2,7 @@
 title: "JVM的栈帧"
 source: https://www.boris1993.com/java-jvm-stack-frame.html
 date: 2019-04-02
-updated: 2026-12-31
+updated: 2027-01-01
 tags: [Java, JVM]
 categories: [学知识]
 ---

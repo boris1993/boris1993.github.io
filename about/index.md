@@ -2,7 +2,7 @@
 title: "About"
 source: https://www.boris1993.com/about/
 date: 2017-11-18
-updated: 2026-12-31
+updated: 2027-01-01
 ---
 
 # About

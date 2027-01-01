@@ -2,7 +2,7 @@
 title: "学习Concourse CI - 快速入门"
 source: https://www.boris1993.com/concourse-quick-start.html
 date: 2020-03-10
-updated: 2026-12-31
+updated: 2027-01-01
 tags: [concourse, concourse-ci]
 categories: [学知识]
 ---
